@@ -1,0 +1,3 @@
+Requiring the user to supply an IP address and port for each service is expedient, and sometimes the useful thing to do (if the user is arranging for themselves to put those IP addresses elsewhere, or they have to match static config). But, it would also be nice to make this optional, by supplying IP addresses when asked to create a service.
+
+As a first pass, address allocation could be built into the store API. However: it's likely that people will have other solutions in place; for instance, if you're using weave, you could ask it for IP addresses, and enter those into DNS in one go (maybe this is an element of a larger "weave integration" though).
